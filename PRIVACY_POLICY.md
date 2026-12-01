@@ -31,7 +31,6 @@ If you have questions, contact us at **[CONTACT EMAIL]**.
 |---|---|
 | **Device and session data:** a push-notification token, platform (iOS / Android), phone model, the time you were last active, and a hashed refresh token | To keep you signed in, to send push notifications to the right devices, and to let you see and sign out your own devices. |
 | **Crash reports and diagnostics** (through Firebase Crashlytics) | To find and fix bugs. |
-| **Usage analytics** (through Firebase Analytics) | To understand which features are used so we can improve the app. |
 | **Technical request data** such as IP address and request time, kept in server logs | To keep the service secure, to limit abuse (rate limiting) and to debug problems. |
 
 ### 1.3 Data from your device (with your permission)
@@ -58,11 +57,15 @@ If you sign in with Google or Apple, we receive from them your email address, yo
 
 We do **not** sell your personal data and we do **not** use it for advertising or to build advertising profiles.
 
+The personal data we ask for (email, name and password, or a Google/Apple sign-in) is needed to create your account; without it you cannot use the app. Fridge content, photos and notifications are optional.
+
+We do **not** use automated decision-making or profiling that has legal or similarly significant effects on you.
+
 ### Legal bases (EU / UK users)
 
 - **Contract**: account data, fridge content and notifications, as needed to provide the app you asked for.
 - **Legitimate interests**: security, abuse prevention, crash reporting and improving the app.
-- **Consent**: camera, photos, push notifications and (where required) analytics. You can withdraw consent at any time in your device settings or in the app, without affecting earlier processing.
+- **Consent**: camera, photos and push notifications. You can withdraw consent at any time in your device settings or in the app, without affecting earlier processing.
 - **Legal obligation**: where the law requires us to keep or disclose data.
 
 ---
@@ -73,7 +76,7 @@ We do **not** sell your personal data and we do **not** use it for advertising o
 - **Service providers (processors)** that run the app for us, bound by their own privacy terms:
   - **Fly.io**: hosts the backend servers.
   - **Neon**: hosts the database.
-  - **Google Firebase** (Cloud Messaging, Crashlytics, Analytics): push notifications, crash reports and analytics. Apple Push Notification service delivers notifications on iOS.
+  - **Google Firebase** (Cloud Messaging and Crashlytics): push notifications and crash reports. Apple Push Notification service delivers notifications on iOS.
   - **Google and Apple**: sign-in, if you choose to use them.
   - **FeatureHub**: used to switch app features on and off. It does not receive your personal data.
   - **Open Food Facts**: when you scan a barcode we may look up the product in this public database. Only the barcode number is sent, not your identity.
@@ -90,12 +93,12 @@ Our servers are located in the United States, and some providers (such as Google
 
 ## 5. How long we keep your data
 
-- **Account and fridge data:** while your account is active. When you delete your account, we delete or anonymise your personal data within **30 days**, except where we must keep it by law.
-- **Items and fridges you delete** are marked as deleted straight away and permanently removed within **30 days**.
+- **Account and fridge data:** while your account is active. When you delete your account, your email address, name, password, sign-in links and devices are erased **immediately**. What remains is an anonymous record with no personal data, which we keep so shared fridges and their history stay consistent for the other members. Fridges that only you were in are deleted with it.
+- **Items and fridges you delete** are hidden straight away and permanently removed within [**30 days**].
 - **Backups** are overwritten on their normal cycle, within [90] days.
 - **Device sessions** are removed when you sign out, or when they expire.
 - **Server logs** are kept for up to [30] days.
-- **Crash and analytics data** is kept for up to [14 months] (the Firebase setting).
+- **Crash data** is kept for up to [14 months] (the Firebase setting).
 
 ---
 
@@ -105,15 +108,15 @@ Depending on where you live (for example under the GDPR, UK GDPR, CCPA/CPRA and 
 
 - **access** the personal data we hold about you and get a copy of it;
 - **correct** data that is wrong;
-- **delete** your data (in the app: *Settings → Delete account*, or email us);
-- **export** your data in a portable format;
+- **delete** your data (in the app: *Settings → User settings → Delete account*, or email us). If you own a fridge that other people use, delete it or remove them first;
+- **export** your data in a portable format (email us and we will send you a copy);
 - **object to or restrict** some processing, and **withdraw consent**;
 - **not be discriminated against** for using these rights;
 - **complain** to your data protection authority (in the EU, [your local authority]).
 
 To use any of these rights, email **[CONTACT EMAIL]**. We will reply within 30 days (45 days where California law allows) and may need to verify your identity first.
 
-You can also, at any time: turn off notifications, camera or photo access in your device settings; sign out of individual devices; and opt out of analytics in the app settings [if you add this switch].
+You can also, at any time: turn off notifications, camera or photo access in your device settings; sign out of individual devices; and delete your account in the app.
 
 **California:** we do not "sell" or "share" personal information as those terms are defined by the CCPA/CPRA.
 
