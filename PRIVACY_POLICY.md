@@ -1,0 +1,145 @@
+# FridgeFriend Privacy Policy
+
+**Last updated:** 1 December 2026
+**Effective date:** [DATE]
+
+FridgeFriend ("we", "us", "the app") helps you and the people you share a kitchen with keep track of the food in your fridge, freezer and pantry, and reminds you before it expires. This policy explains what personal data we collect, why, who we share it with, and the choices you have.
+
+If you have questions, contact us at **[CONTACT EMAIL]**.
+
+**Data controller:** [YOUR NAME / ORGANISATION, ADDRESS, COUNTRY]
+
+---
+
+## 1. Data we collect
+
+### 1.1 Data you give us
+
+| Data | Why we need it |
+|---|---|
+| **Email address** | To create and identify your account and to let you sign in. |
+| **Password** (only if you sign up with email). Stored only as a salted hash, never in plain text. | To sign you in. |
+| **Display name** (from your Google or Apple account, or one you choose; you can use a different name in each fridge) | To show other members of a shared fridge who added or used an item. |
+| **Language / locale** | To show the app in your language. |
+| **Fridge content:** fridge, container and item names, amounts, units, expiry and best-before dates, the date opened, comments, and photos you attach to an item | This is the core function of the app. |
+| **Sharing data:** the invite code of a fridge, the members of a fridge, their permissions (put in / take out), and access expiry dates | To let you share a fridge with household members. |
+| **Notification settings:** how many days before expiry you want a warning, the time of day, and who in the fridge gets notified | To send reminders the way you want them. |
+
+### 1.2 Data collected automatically
+
+| Data | Why we need it |
+|---|---|
+| **Device and session data:** a push-notification token, platform (iOS / Android), phone model, the time you were last active, and a hashed refresh token | To keep you signed in, to send push notifications to the right devices, and to let you see and sign out your own devices. |
+| **Crash reports and diagnostics** (through Firebase Crashlytics) | To find and fix bugs. |
+| **Usage analytics** (through Firebase Analytics) | To understand which features are used so we can improve the app. |
+| **Technical request data** such as IP address and request time, kept in server logs | To keep the service secure, to limit abuse (rate limiting) and to debug problems. |
+
+### 1.3 Data from your device (with your permission)
+
+- **Camera**: to scan product barcodes and to take photos of items. Images are used only for these purposes. Barcode scanning is processed on your device.
+- **Photo library**: only if you choose to attach an existing photo to an item.
+- **Notifications**: to send expiry reminders. You can turn this off in your device settings at any time.
+
+We do **not** collect your precise location, contacts, or payment information.
+
+### 1.4 Sign in with Google or Apple
+
+If you sign in with Google or Apple, we receive from them your email address, your name (if you allow it) and an identifier unique to you for our app. We do not receive your Google or Apple password. Apple's "Hide My Email" option is supported: we will then only see Apple's relay address.
+
+---
+
+## 2. How we use your data
+
+- To provide the app: your account, your fridges and items, sharing with others, and syncing between your devices and offline use.
+- To send expiry reminders and other notifications you have turned on.
+- To keep the service secure, prevent abuse and fix errors.
+- To improve and develop the app.
+- To comply with legal obligations.
+
+We do **not** sell your personal data and we do **not** use it for advertising or to build advertising profiles.
+
+### Legal bases (EU / UK users)
+
+- **Contract**: account data, fridge content and notifications, as needed to provide the app you asked for.
+- **Legitimate interests**: security, abuse prevention, crash reporting and improving the app.
+- **Consent**: camera, photos, push notifications and (where required) analytics. You can withdraw consent at any time in your device settings or in the app, without affecting earlier processing.
+- **Legal obligation**: where the law requires us to keep or disclose data.
+
+---
+
+## 3. Who sees your data
+
+- **Other members of your fridge** can see the fridge's content, who added each item, and the display names of the other members. Share an invite code only with people you trust. Fridge owners can remove members.
+- **Service providers (processors)** that run the app for us, bound by their own privacy terms:
+  - **Fly.io**: hosts the backend servers.
+  - **Neon**: hosts the database.
+  - **Google Firebase** (Cloud Messaging, Crashlytics, Analytics): push notifications, crash reports and analytics. Apple Push Notification service delivers notifications on iOS.
+  - **Google and Apple**: sign-in, if you choose to use them.
+  - **FeatureHub**: used to switch app features on and off. It does not receive your personal data.
+  - **Open Food Facts**: when you scan a barcode we may look up the product in this public database. Only the barcode number is sent, not your identity.
+- **Authorities**, if required by law or to protect our rights, users or the public.
+- **A buyer or successor**, if the project is transferred. We would tell you first.
+
+---
+
+## 4. International transfers
+
+Our servers are located in the United States, and some providers (such as Google) process data in several countries. If you are in the EEA, UK or Switzerland, your data is therefore transferred outside your region. Where required we rely on safeguards such as the EU Standard Contractual Clauses or the EU-U.S. Data Privacy Framework.
+
+---
+
+## 5. How long we keep your data
+
+- **Account and fridge data:** while your account is active. When you delete your account, we delete or anonymise your personal data within **30 days**, except where we must keep it by law.
+- **Items and fridges you delete** are marked as deleted straight away and permanently removed within **30 days**.
+- **Backups** are overwritten on their normal cycle, within [90] days.
+- **Device sessions** are removed when you sign out, or when they expire.
+- **Server logs** are kept for up to [30] days.
+- **Crash and analytics data** is kept for up to [14 months] (the Firebase setting).
+
+---
+
+## 6. Your rights and choices
+
+Depending on where you live (for example under the GDPR, UK GDPR, CCPA/CPRA and similar laws), you may have the right to:
+
+- **access** the personal data we hold about you and get a copy of it;
+- **correct** data that is wrong;
+- **delete** your data (in the app: *Settings → Delete account*, or email us);
+- **export** your data in a portable format;
+- **object to or restrict** some processing, and **withdraw consent**;
+- **not be discriminated against** for using these rights;
+- **complain** to your data protection authority (in the EU, [your local authority]).
+
+To use any of these rights, email **[CONTACT EMAIL]**. We will reply within 30 days (45 days where California law allows) and may need to verify your identity first.
+
+You can also, at any time: turn off notifications, camera or photo access in your device settings; sign out of individual devices; and opt out of analytics in the app settings [if you add this switch].
+
+**California:** we do not "sell" or "share" personal information as those terms are defined by the CCPA/CPRA.
+
+---
+
+## 7. Security
+
+We protect your data with encryption in transit (HTTPS), hashed passwords, short-lived access tokens, rate limiting on sign-in and invite codes, and secure storage of tokens on your device. No system is perfectly secure. If a breach affects you, we will notify you and the authorities as the law requires.
+
+---
+
+## 8. Children
+
+FridgeFriend is not directed at children under **13** (or under 16 where your country sets that age). We do not knowingly collect their data. If you believe a child has given us personal data, contact us and we will delete it.
+
+---
+
+## 9. Changes to this policy
+
+We may update this policy. We will change the "Last updated" date above and, for material changes, tell you in the app or by email before they take effect.
+
+---
+
+## 10. Contact
+
+**[YOUR NAME / ORGANISATION]**
+[ADDRESS]
+Email: **[CONTACT EMAIL]**
+EU representative / Data Protection Officer (if applicable): [DETAILS]
