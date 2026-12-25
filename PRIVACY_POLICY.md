@@ -95,7 +95,7 @@ We do **not** use automated decision-making or profiling that has legal or simil
 
 ## 4. International transfers
 
-Our servers are located in the United States, and some providers (such as Sentry and Google) process data in other countries too. Crash reports go to Sentry's [US / EU] data centre. If you are in the EEA, UK or Switzerland, your data is therefore transferred outside your region. Where required we rely on safeguards such as the EU Standard Contractual Clauses or the EU-U.S. Data Privacy Framework.
+Our servers are located in the United States, and some providers (such as Sentry and Google) process data in other countries too. Crash reports are stored in Sentry's data centre in the European Union; Sentry is a US company, so its staff elsewhere may access them. If you are in the EEA, UK or Switzerland, your data is therefore transferred outside your region. Where required we rely on safeguards such as the EU Standard Contractual Clauses or the EU-U.S. Data Privacy Framework.
 
 ---
 
