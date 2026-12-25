@@ -1,13 +1,12 @@
 # FridgeFriend Privacy Policy
 
 **Last updated:** 25 December 2026
-**Effective date:** [DATE]
 
 FridgeFriend ("we", "us", "the app") helps you and the people you share a kitchen with keep track of the food in your fridge, freezer and pantry, and reminds you before it expires. This policy explains what personal data we collect, why, who we share it with, and the choices you have.
 
-If you have questions, contact us at **[CONTACT EMAIL]**.
+If you have questions, contact us at **appfridgefriend@gmail.com**.
 
-**Data controller:** [YOUR NAME / ORGANISATION, ADDRESS, COUNTRY]
+**Data controller:** Ervin L Bacsko, Denmark
 
 ---
 
@@ -120,9 +119,9 @@ Depending on where you live (for example under the GDPR, UK GDPR, CCPA/CPRA and 
 - **export** your data in a portable format (email us and we will send you a copy);
 - **object to or restrict** some processing, and **withdraw consent**;
 - **not be discriminated against** for using these rights;
-- **complain** to your data protection authority (in the EU, [your local authority]).
+- **complain** to your data protection authority (in Denmark, [Datatilsynet](https://www.datatilsynet.dk)).
 
-To use any of these rights, email **[CONTACT EMAIL]**. We will reply within 30 days (45 days where California law allows) and may need to verify your identity first.
+To use any of these rights, email **appfridgefriend@gmail.com**. We will reply within 30 days (45 days where California law allows) and may need to verify your identity first.
 
 You can also, at any time: turn off notifications or camera access in your device settings; sign out of individual devices; and delete your account in the app.
 
@@ -150,7 +149,6 @@ We may update this policy. We will change the "Last updated" date above and, for
 
 ## 10. Contact
 
-**[YOUR NAME / ORGANISATION]**
-[ADDRESS]
-Email: **[CONTACT EMAIL]**
-EU representative / Data Protection Officer (if applicable): [DETAILS]
+**Ervin L Bacsko**
+Denmark
+Email: **appfridgefriend@gmail.com**
