@@ -106,7 +106,7 @@ Our servers are located in the United States, and some providers (such as Sentry
 - **Backups** are overwritten on their normal cycle, within [90] days.
 - **Device sessions** are removed when you sign out, or when they expire.
 - **Server logs** are kept for up to [30] days.
-- **Crash reports** are kept by Sentry for up to [90] days, then deleted.
+- **Crash reports** are kept by Sentry for up to 30 days, then deleted.
 
 ---
 
